@@ -76,3 +76,4 @@ Medostics is an AI-driven tool and not a replacement for professional medical ju
 
 ---
 *Built for the future of aerospace medical diagnostics.*
+
